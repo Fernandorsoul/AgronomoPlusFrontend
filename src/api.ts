@@ -1,8 +1,6 @@
-// Arquivo corrigido: adicionado axios como dependência, que estava faltando no package.json
-// Isso resolveu o erro "Cannot find module 'axios'" no frontend
 import axios from 'axios';
 
-const API_BASE_URL = 'http://localhost:5299/api';
+const API_BASE_URL = import.meta.env.VITE_API_BASE_URL?.trim() || 'http://localhost:5299/api';
 
 const api = axios.create({
   baseURL: API_BASE_URL,

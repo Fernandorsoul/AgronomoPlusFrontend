@@ -1,12 +1,6 @@
 // Arquivo adicional para APIs que ainda não têm endpoints implementados no backend
 // Corrigido: Adicionado para suportar componentes frontend que precisam de dados dinâmicos
-import axios from 'axios';
-
-const API_BASE_URL = 'http://localhost:5299/api';
-
-const api = axios.create({
-  baseURL: API_BASE_URL,
-});
+import api from './api';
 
 export interface MovimentacaoFinanceira {
   id: string;
